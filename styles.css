@@ -1,0 +1,90 @@
+/* General reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+}
+
+/* Calculator container */
+.calculator {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  width: 320px;
+  overflow: hidden;
+}
+
+/* Display area */
+.display {
+  background: #222;
+  color: #fff;
+  padding: 20px;
+  text-align: right;
+}
+
+#expression {
+  font-size: 14px;
+  opacity: 0.7;
+  min-height: 20px;
+}
+
+#result {
+  font-size: 32px;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* Buttons grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  padding: 15px;
+}
+
+.btn {
+  padding: 18px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: #f0f0f0;
+  transition: all 0.2s ease;
+}
+
+.btn:hover {
+  background: #e2e2e2;
+}
+
+.operator {
+  background: #ffc107;
+  color: #fff;
+  font-weight: bold;
+}
+
+.operator:hover {
+  background: #e0a800;
+}
+
+.action {
+  background: #ddd;
+}
+
+.equal {
+  background: #28a745;
+  color: #fff;
+  grid-column: span 1;
+}
+
+.equal:hover {
+  background: #218838;
+}
